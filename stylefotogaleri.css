@@ -1,0 +1,347 @@
+/* =====================
+   GENEL
+   ===================== */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: "Changa", sans-serif;
+    color: #e5e7eb;
+    background: linear-gradient(
+        -45deg,
+        #020617,
+        #020617,
+        #0f172a,
+        #020617
+    );
+    background-size: 400% 400%;
+    animation: bgMove 20s ease infinite;
+}
+
+/* ARKA PLAN ANİMASYONU */
+@keyframes bgMove {
+    0% { background-position: 0% 50%; }
+    50% { background-position: 100% 50%; }
+    100% { background-position: 0% 50%; }
+}
+
+/* =====================
+   HEADER & MENÜ
+   ===================== */
+header {
+    background: #020617;
+    padding: 15px 0;
+    box-shadow: 0 6px 25px rgba(0,0,0,.85);
+}
+
+nav ul {
+    list-style: none;
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+}
+
+nav ul li a {
+    color: #e5e7eb;
+    text-decoration: none;
+    font-size: 18px;
+    transition: 0.3s;
+    text-shadow: 0 0 6px rgba(96,165,250,0.4);
+}
+
+nav ul li a:hover {
+    color: #60a5fa;
+    text-shadow: 0 0 14px #60a5fa;
+}
+
+/* =====================
+   SECTİON GENEL
+   ===================== */
+section {
+    max-width: 1100px;
+    margin: 60px auto;
+    padding: 50px 30px;
+    background: #020617;
+    border-radius: 16px;
+    box-shadow: 0 20px 50px rgba(0,0,0,.85);
+}
+
+/* =====================
+   BAŞLIK
+   ===================== */
+h1 {
+    text-align: center;
+    margin-bottom: 40px;
+    color: #93c5fd;
+    text-shadow: 0 0 16px rgba(147,197,253,.6);
+}
+
+/* =====================
+   GALERİ
+   ===================== */
+.galeri-container {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+    gap: 25px;
+}
+
+.galeri-item {
+    background: #000000;
+    padding: 14px;
+    border-radius: 16px;
+    border: 1px solid rgba(96,165,250,.25);
+    transition: 0.3s;
+}
+
+.galeri-item:hover {
+    transform: translateY(-8px);
+    box-shadow:
+        0 0 20px rgba(96,165,250,.6),
+        0 0 40px rgba(96,165,250,.4);
+}
+
+.galeri-item img {
+    width: 100%;
+    border-radius: 12px;
+    box-shadow: 0 10px 30px rgba(0,0,0,.9);
+}
+
+/* =====================
+   İLETİŞİM FORM
+   ===================== */
+form {
+    max-width: 500px;
+    margin: auto;
+}
+
+input, textarea {
+    width: 100%;
+    margin-bottom: 15px;
+    padding: 10px;
+    background: #000000;
+    border: 1px solid #1e293b;
+    border-radius: 6px;
+    color: #e5e7eb;
+}
+
+input::placeholder,
+textarea::placeholder {
+    color: #9ca3af;
+}
+
+input:focus,
+textarea:focus {
+    outline: none;
+    border-color: #60a5fa;
+    box-shadow: 0 0 10px rgba(96,165,250,.7);
+}
+
+/* =====================
+   BUTON
+   ===================== */
+button {
+    width: 100%;
+    padding: 12px;
+    background: linear-gradient(135deg, #1e3a8a, #020617);
+    border: none;
+    border-radius: 8px;
+    color: #e5e7eb;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+button:hover {
+    background: linear-gradient(135deg, #2563eb, #020617);
+    box-shadow: 0 0 20px rgba(96,165,250,.8);
+}
+
+/* =====================
+   FOOTER
+   ===================== */
+
+
+/* =====================
+   MOBİL
+   ===================== */
+@media (max-width: 600px) {
+    nav ul {
+        flex-direction: column;
+        gap: 15px;
+    }
+}
+/* =====================
+   GALERİ ZOOM + BLUR
+   ===================== */
+
+.galeri-item {
+    overflow: hidden; /* taşan blur'u gizler */
+}
+
+.galeri-item img {
+    transition: transform 0.4s ease, filter 0.4s ease;
+}
+
+/* Hover olduğunda */
+.galeri-item:hover img {
+    transform: scale(1.15);
+    filter: none;
+}
+
+/* =====================
+   LIGHTBOX
+   ===================== */
+.lightbox {
+    position: fixed;
+    inset: 0;
+    background: rgba(0,0,0,0.9);
+    display: none;
+    align-items: center;
+    justify-content: center;
+    z-index: 9999;
+}
+
+.lightbox img {
+    max-width: 90%;
+    max-height: 90%;
+    border-radius: 16px;
+    box-shadow: 0 0 40px rgba(96,165,250,0.8);
+    animation: zoomIn 0.3s ease;
+}
+
+@keyframes zoomIn {
+    from {
+        transform: scale(0.7);
+        opacity: 0;
+    }
+    to {
+        transform: scale(1);
+        opacity: 1;
+    }
+}
+
+.close {
+    position: absolute;
+    top: 25px;
+    right: 35px;
+    font-size: 40px;
+    color: #fff;
+    cursor: pointer;
+}
+
+.galeri-item:nth-child(4),
+.galeri-item:nth-child(6) {
+    justify-self: center;
+    align-self: center;
+}
+
+footer {
+    background: #020617;
+    padding: 30px 10px;
+    text-align: center;
+    box-shadow: 0 -10px 30px rgba(0,0,0,0.8);
+}
+
+footer p {
+    margin-top: 15px;
+    font-size: 14px;
+    color: #9ca3af;
+}
+
+/* Sosyal Medya */
+.social {
+    display: flex;
+    justify-content: center;
+    gap: 25px;
+}
+
+.social a {
+    color: #e5e7eb;
+    text-decoration: none;
+    font-size: 16px;
+    position: relative;
+    transition: 0.3s;
+}
+
+/* Neon Hover */
+.social a:hover {
+    color: #60a5fa;
+    text-shadow:
+        0 0 6px #60a5fa,
+        0 0 18px rgba(96,165,250,0.8);
+    transform: translateY(-3px);
+}
+
+.social {
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    flex-wrap: wrap;
+}
+
+.social a {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    color: #e5e7eb;
+    text-decoration: none;
+    font-size: 16px;
+    transition: 0.3s;
+}
+
+/* İkon */
+.social i {
+    font-size: 18px;
+    color: #60a5fa;
+    transition: 0.3s;
+}
+
+
+.social a:hover i {
+    text-shadow:
+        0 0 8px #60a5fa,
+        0 0 20px rgba(96,165,250,0.9);
+}
+
+footer {
+    background: rgba(2, 6, 23, 0.75);
+    backdrop-filter: blur(12px);
+    border-top: 1px solid rgba(255,255,255,0.08);
+}
+
+.social a {
+    position: relative;
+}
+
+.social a::after {
+    content: "";
+    position: absolute;
+    left: 0;
+    bottom: -6px;
+    width: 0;
+    height: 2px;
+    background: linear-gradient(90deg, #60a5fa, #38bdf8);
+    box-shadow: 0 0 10px #60a5fa;
+    transition: width 0.4s ease;
+}
+
+.social a:hover::after {
+    width: 100%;
+}
+
+.bg-animation {
+    position: fixed;
+    inset: 0;
+    background:
+        radial-gradient(circle at 20% 20%, rgba(96,165,250,.15), transparent 40%),
+        radial-gradient(circle at 80% 80%, rgba(59,130,246,.15), transparent 40%);
+    animation: floatBg 15s ease-in-out infinite alternate;
+    z-index: -1;
+}
+
+@keyframes floatBg {
+    from { transform: translateY(0); }
+    to { transform: translateY(-40px); }
+}

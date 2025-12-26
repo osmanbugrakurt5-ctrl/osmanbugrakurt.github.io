@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <link href="https://fonts.googleapis.com/css2?family=Changa:wght@200..800&display=swap" rel="stylesheet">
+
+    <title>Foto Galeri</title>
+    <link rel="stylesheet" href="stylefotogaleri.css">
+    
+</head>
+<body>
+
+<header>
+    <nav>
+        <ul>
+            <li><a href="uygulama.html">Ana Sayfa</a></li>
+            <li><a href="#galeri">Foto Galeri</a></li>
+            <li><a href="#iletisim">İletişim</a></li>
+        </ul>
+    </nav>
+</header>
+
+<section id="galeri">
+    <h1>Foto Galerisi</h1>
+
+    <div class="galeri-container">
+        <div class="galeri-item">
+            <img src="img/foto.jpg" onclick="openLightbox(this.src)">
+        </div>
+
+        <div class="galeri-item">
+            <img src="img/foto8.jpg" onclick="openLightbox(this.src)">
+        </div>
+
+        <div class="galeri-item">
+            <img src="img/foto9.jpg" onclick="openLightbox(this.src)">
+        </div>
+
+        <div class="galeri-item">
+            <img src="img/foto10.jfif" onclick="openLightbox(this.src)">
+        </div>
+
+        <div class="galeri-item">
+            <img src="img/foto7.webp" onclick="openLightbox(this.src)">
+        </div>
+
+        <div class="galeri-item">
+            <img src="img/foto5.jpg" onclick="openLightbox(this.src)">
+        </div>
+
+        <div class="galeri-item">
+            <img src="img/foto6.jpg" onclick="openLightbox(this.src)">
+        </div>
+
+        <div class="galeri-item">
+            <img src="img/foto1.jpg" onclick="openLightbox(this.src)">
+        </div>
+
+        <div class="galeri-item">
+            <img src="img/foto2.jpg" onclick="openLightbox(this.src)">
+        </div>
+    </div>
+</section>
+
+<section id="iletisim">
+    <h1>İletişim</h1>
+    <form>
+        <input type="text" placeholder="Adınız" required>
+        <input type="email" placeholder="E-posta" required>
+        <textarea placeholder="Mesajınız" required></textarea>
+        <button type="submit">Gönder</button>
+    </form>
+</section>
+
+
+
+<div class="lightbox" id="lightbox">
+    <span class="close" id="closeBtn">&times;</span>
+    <img id="lightbox-img">
+</div>
+
+
+<script src="lightbox.js"></script>
+
+<!-- Footer -->
+    <footer>
+    <div class="social">
+        <a href="https://github.com/KULLANICIADI" target="_blank">
+            <i class="fa-brands fa-github"></i> GitHub
+        </a>
+
+        <a href="https://www.linkedin.com/in/KULLANICIADI" target="_blank">
+            <i class="fa-brands fa-linkedin"></i> LinkedIn
+        </a>
+
+        <a href="https://www.instagram.com/kurt_osmn61" target="_blank">
+            <i class="fa-brands fa-instagram"></i> Instagram
+        </a>
+
+        <a href="mailto:mailadresin@gmail.com">
+            <i class="fa-solid fa-envelope"></i> Mail
+        </a>
+    </div>
+
+    <p>© 2025 Osman Buğra Kurt</p>
+</footer>
+</body>
+</html>

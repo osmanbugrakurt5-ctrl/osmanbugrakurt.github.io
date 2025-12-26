@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link href="https://fonts.googleapis.com/css2?family=Changa:wght@200..800&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+      <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+
+
+    <title>Kişisel Portföy</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+	<div class="bg-animation"></div>
+
+    <!-- Navigasyon Menüsü -->
+    <header>
+        <nav>
+            <ul>
+                <li><a href="#hakkimda">Hakkımda</a></li>
+               
+                <li><a href="#iletisim">İletişim</a></li>
+                <li><a href="fotogaleri.html">Foto Galeri</a></li>
+  
+            </ul>
+        </nav>
+    </header>
+
+    <!-- Hakkımda Bölümü -->
+    <section id="hakkimda">
+        <h1>Hakkımda</h1>
+        <p>Merhaba! Benim adım Osman Buğra Kurt Ben bir web geliştiricisiyim ve HTML, CSS, JavaScript<br> gibi teknolojilerle web projeleri yapıyorum.
+        	Aynı zamanda futbolla'da ilgileniyorum.<br>17 yaşında bir lise öğrencisiyim Trabzonluyum.</p>
+        <img src="img/profil.jpg" alt="Profil Fotoğrafım" />
+    </section>
+
+    <!-- Projelerim Bölümü -->
+    <section id="projeler">
+        <h1>Projelerim</h1>
+        <div class="proje">
+            <h2>Proje 1: Web Sitesi</h2>
+            <p>HTML, CSS ve JavaScript kullanarak geliştirdiğim bir web sitesi.</p>
+            <a href="https://linktoproje.com" target="_blank">Projeyi Görüntüle</a>
+        </div>
+        <div class="proje">
+            <h2>Proje 2: Blog Sayfası</h2>
+            <p>CSS ile tasarımı ve HTML ile yapısı oluşturduğum bir blog sayfası.</p>
+            <a href="https://linktoproje.com" target="_blank">Projeyi Görüntüle</a>
+        </div>
+    </section>
+
+    <!-- İletişim Bölümü -->
+    <section id="iletisim">
+        <h1>İletişim</h1>
+        <form action="submit_form.php" method="post">
+            <label for="isim">Adınız:</label>
+            <input type="text" id="isim" name="isim" required>
+
+            <label for="email">E-posta:</label>
+            <input type="email" id="email" name="email" required>
+
+            <label for="mesaj">Mesajınız:</label>
+            <textarea id="mesaj" name="mesaj" required></textarea>
+
+            <button type="submit">Gönder</button>
+        </form>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+    <div class="social">
+        <a href="https://github.com/osmanbugrakurt5-ctrl" target="_blank">
+            <i class="fa-brands fa-github"></i> GitHub
+        </a>
+
+        <a href="https://www.linkedin.com/in/KULLANICIADI" target="_blank">
+            <i class="fa-brands fa-linkedin"></i> LinkedIn
+        </a>
+
+        <a href="https://www.instagram.com/kurt_osmn61" target="_blank">
+            <i class="fa-brands fa-instagram"></i> Instagram
+        </a>
+
+        <a href="mailto:mailadresin@gmail.com">
+            <i class="fa-solid fa-envelope"></i> Mail
+        </a>
+    </div>
+
+    <p>© 2025 Osman Buğra Kurt</p>
+</footer>
+
+   
+</body>
+</html>
